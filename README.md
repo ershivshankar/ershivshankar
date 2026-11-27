@@ -18,7 +18,7 @@
 <br/>
 
 <a href="https://github.com/ershivshankar">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+AI-driven+solutions+%F0%9F%9A%80;Full+Stack+%7C+Machine+Learning+%7C+IoT+Builder;B.Tech+IT+%40+Vel+Tech+University+%7C+CGPA+8.69+%7C+2023+%E2%80%93+2027+%F0%9F%8E%93;Open+Source+Contributor+%26+Hackathon+Enthusiast" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+AI-driven+solutions+%F0%9F%9A%80;Full+Stack+%7C+Machine+Learning+%7C+IoT+Builder; B.Tech+IT+%40+Vel+Tech+University+%7C+CGPA+8.69+%7C+2023+%E2%80%93+2027+%F0%9F%8E%93;Open+Source+Contributor+%26+Hackathon+Enthusiast" alt="Typing SVG"/>
 </a>
 
 </div>
